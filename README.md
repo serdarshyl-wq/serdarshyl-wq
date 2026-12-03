@@ -10,7 +10,7 @@ Creative Jamstack developer. I build websites that feel alive: scroll-driven, an
 
 **Stack**
 
-Next.js · TypeScript · Tailwind · GSAP · Lenis · three.js · Blender · Sanity
+HTML · CSS · JavaScript · TypeScript · Next.js · Tailwind · GSAP · Lenis · three.js · Blender · Sanity
 
 **Contact**
 
